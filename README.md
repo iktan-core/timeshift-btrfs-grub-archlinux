@@ -48,13 +48,13 @@ sudo systemctl enable --now grub-btrfsd
 sudo timeshift-gtk
 ```
 
-![seleccionamos BTRFS](/home/iktan-core/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-12-24%2019-34-45.png)
+![seleccionamos BTRFS](Captura%20desde%202026-12-24%2019-34-45.png)
 
 Timeshift detecta Btrfs automáticamente por el esquema de subvolúmenes. Verificar que el modo seleccionado sea BTRFS y no RSYNC.
 
 En la programación yo elegí:
 
-![descripción de la imagen](/home/iktan-core/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-12-24%2019-35-11.png)
+![descripción de la imagen](Captura%20desde%202026-12-24%2019-35-11.png)
 
 - mensual con conservar 1
 - semanal con conservar 3
